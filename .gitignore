@@ -1,0 +1,33 @@
+# Python cache and environment files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environment
+.env
+.venv
+env/
+venv/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Database files
+*.db
+*.db-journal
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
